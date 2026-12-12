@@ -14,4 +14,4 @@ I publish open-source tools, reproducible benchmarks, and technical notes coveri
 
 ## Links
 
-[soyayaos.com](https://soyayaos.com/) · [LinkedIn](https://www.linkedin.com/in/soyayaos/) · [X](https://x.com/soyayaos) · `hi@soyayaos.com`
+[soyayaos.com](https://soyayaos.com/) · [LinkedIn](https://www.linkedin.com/in/soyayaos/) · [X](https://x.com/soyayaos) · `soyayaos@gmail.com`
